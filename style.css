@@ -1,0 +1,271 @@
+
+
+/* Glassmorphism + Neon UI Styling */
+.branding {
+  position: absolute;
+  top: 40px;
+  left: 50px;
+  color: white;
+  z-index: 1;
+}
+
+.branding .logo {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.branding h1 {
+  font-size: 2rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+.branding p {
+  font-size: 1rem;
+  line-height: 1.4;
+  max-width: 300px;
+  opacity: 0.9;
+}
+
+
+/* Apply to all pages */
+body {
+  background: url("images/bg-cover.png") no-repeat center center fixed;
+  background-size: 100% 100%;
+  background-position: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  margin-top: 100px;
+  justify-content: center;
+  align-items: center;
+  
+  color: #fff;
+}
+
+/* Centered glassmorphic form */
+fieldset {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 15px;
+  width: 350px;
+  margin: 50px auto;
+  margin-top: 100px;
+  overflow: hidden;
+  padding-right: 15px;
+  padding-top:auto;
+  box-shadow:
+    0 0 30px rgb(52, 231, 231),
+    0 0 10px rgba(186, 186, 186, 0.537);
+}
+
+
+
+
+#summa{
+  text-decoration: underline;
+  text-decoration-color: #00f7ff;
+  text-align: right;
+  font-size: .9rem;
+  
+}
+#summa0{
+  text-decoration: underline;
+  text-decoration-color: #00f7ff;
+  font-size: .9rem;
+  text-align: center;
+  
+}
+
+
+/* Form labels and inputs */
+label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+  color: #f0f0f0;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  margin-bottom: 15px;
+  outline: none;
+  max-width: 250px;
+  box-sizing: border-box;
+  padding-left: 60px;
+  transition: 0.3s;
+}
+
+input[type="email"]:focus{ 
+  box-shadow: 0 0 10px #00f7ff;
+  transform: scale(1.02);
+  
+}
+
+input:focus {
+  box-shadow: 0 0 10px #00f7ff;
+  transform: scale(1.02);
+}
+
+/* Button styles */
+input[type="submit"],
+input[type="button"],
+button {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px 5px 0;
+  transition: 0.3s ease;
+  
+  font-size: 1rem;
+}
+
+/* Back buttons - red glow */
+#back {
+  background: #ff2e2e;
+  color: white;
+  box-shadow: 0 0 10px #ff2e2e;
+}
+
+#back:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff2e2e, 0 0 40px #ff5a5a;
+}
+
+  /* Next / Submit buttons - blue or neon rose */
+  #next, input[type="submit"], button {
+    background: #00f7ff;
+    color: black;
+    box-shadow: 0 0 10px #00f7ff;
+    
+  }
+
+#next:hover,
+input[type="submit"]:hover,
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00f7ff, 0 0 40px #a600ff;
+  color: white;
+}
+
+/* Link hover glow */
+a {
+  color: #ff91f5;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+a:hover {
+  text-shadow: 0 0 5px #ff91f5, 0 0 10px #ff91f5;
+}
+
+
+/* signnup adjustments */
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  
+}
+
+
+#otpbutton {
+  margin-left: 160px;
+  margin-top: 25px;
+  
+ 
+}
+
+#otpbutton {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #00f7ff;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 0 10px #00f7ff;
+  transition: all 0.3s ease;
+}
+
+#otpbutton:hover {
+  background-color: #0ef;
+  box-shadow: 0 0 15px #00f7ff, 0 0 25px #00f7ff;
+  transform: scale(1.05);
+}
+
+
+/*==============================================css for movie-cat.html=========================================================*/
+.language-select {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.language-select select {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #58e0ff;
+  backdrop-filter: blur(5px);
+  font-weight: bold;
+  box-shadow: 0 0 15px #58e0ff77;
+  transition: 0.3s ease;
+}
+
+.language-select .btn {
+  padding: 10px 15px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  font-size: 1.5rem;
+  color: #58e0ff;
+  text-decoration: none;
+  box-shadow: 0 0 20px #58e0ff88;
+  transition: 0.3s ease;
+}
+
+.language-select .btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #58e0ff;
+}
+
+.poster-gallery {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+.poster-gallery img {
+  width: 180px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #58e0ff66;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.poster-gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #58e0ff;
+}
+

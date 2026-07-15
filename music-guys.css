@@ -1,0 +1,176 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+}
+
+.background {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: url('../CLASS_PROJECT/newbg.png') no-repeat center center/cover;
+  z-index: -1;
+  filter: brightness(0.9);
+  background-size: 100% 100%;
+  
+}
+
+.glass-container {
+  max-width: 100%;
+  
+  margin-top: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  margin-bottom: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px #58e0ff;
+}
+
+.box {
+  border-top: 10px solid;
+  border-bottom: 10px solid;
+  border-image: linear-gradient(90deg, #7df6ff, #ff00cc, #a1fee1) 1;
+  border-image-slice: 1;
+}
+
+
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-shadow: #58e0ff 0 0 10px;
+  color: #58e0ff;
+  margin-bottom: 5px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+}
+
+.person-name {
+  font-size: 40px;
+ 
+    font-weight: bold;
+    margin-bottom: 0px;
+  color: #58e0ff;
+    text-shadow: 0 0 10px #44ecff;
+  padding-left: 0px;
+  padding-bottom: 5px;
+}
+.h1{
+    margin-bottom: 0px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 35px rgb(86, 230, 255);
+}
+
+.summary {
+    padding-bottom: 0px;
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.6;
+ color: aqua;
+    text-shadow: 0 0 5px #58e0ff;
+  margin-top: 2px
+}
+.person-name{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background: #ccc;
+  margin: 30px 0;
+  opacity: 0.3;
+}
+
+.songs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.song {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #58e0ff44;
+}
+
+audio {
+  width: 60%;
+  color: #58e0ff;
+  
+}
+#sname{
+    color: #000000;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 20px;
+    padding-left: 20px;
+    text-shadow: 0 0 15px #000000;
+}
+
+
+.audio-container {
+  background: rgba(19, 196, 232, 0.97);
+  border-radius: 20px;
+  padding: 10px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 15px #58e0ff;
+  margin-bottom: 20px;
+}
+audio {
+  width: 100%;
+  filter: invert(1.5); /* Try this to flip white to dark */
+}
+
+
+
+/* Back buttons - red glow */
+#back {
+  margin-top: 10px;
+  margin-right: 500px;
+  margin-left: 20px;
+  background: #ff2e2e;
+  color: white;
+  box-shadow: 0 0 10px #ff2e2e;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 10px 10px;
+  text-decoration: none;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  
+}
+
+#back:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff2e2e, 0 0 40px #ff5a5a;
+}
